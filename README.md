@@ -96,4 +96,4 @@ R · e1071 (SVM) · caret · pROC · ggplot2 · dplyr · R Markdown
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/olucasmnzs) · [GitHub](https://github.com/lucasmnzs)
+📫 [LinkedIn](https://www.linkedin.com/in/olucasmnzs) · [GitHub](https://github.com/lucasmnzs) · [Portfolio] (https://lucas-menezes.netlify.app/)
